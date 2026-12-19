@@ -418,7 +418,7 @@ main { counter-reset: stage; }
   z-index: 0;
   overflow: hidden;
   pointer-events: none;
-  background-image: url("../assets/hero/hero-bg.png");
+  background-image: url("../assets/hero/hero-bg.jpg");
   background-size: cover;
   background-position: 48% 55%;
   filter: brightness(0.72) contrast(1.15) saturate(1.15);
