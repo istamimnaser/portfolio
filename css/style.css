@@ -1133,7 +1133,7 @@ svg.tech-pill-icon { color: var(--ink-70); stroke-width: 1.7; }
 .hobby-shot-caption em { font-style: normal; color: var(--ink-70); }
 .hobby-shot:hover img { border-color: var(--line-strong); }
 .hobby-shot--tank { margin: 0; }
-.hobby-shot--tank img { object-position: 50% 62%; }
+.hobby-shot--tank img { object-position: 50% 55%; }
 .hobby-shot:hover .hobby-shot-caption { color: var(--accent); }
 
 /* ===================== Github activity ===================== */
