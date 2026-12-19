@@ -970,6 +970,14 @@ svg.tech-pill-icon { color: var(--ink-70); stroke-width: 1.7; }
   gap: 72px;
 }
 .ms-cv-body--solo { grid-template-columns: 1fr; max-width: 860px; }
+.ms-track-gallery { display: flex; flex-direction: column; gap: 12px; margin-top: 20px; }
+.ms-track-shot { margin: 0; border-radius: var(--radius-sm); overflow: hidden; border: 1px solid var(--line); background: var(--bg-soft); }
+.ms-track-shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ms-track-shot--wide img { aspect-ratio: 16 / 7; }
+/* Two photos side by side at the same height: each column is as wide as its
+   photo's aspect ratio, so neither gets cropped. */
+.ms-track-pair { display: flex; gap: 12px; }
+.ms-track-pair .ms-track-shot { flex-grow: calc(var(--ar)); flex-shrink: 1; flex-basis: 0; min-width: 0; aspect-ratio: var(--ar); }
 .ms-cv-block {
   display: grid;
   grid-template-columns: 160px 1fr;
@@ -1124,6 +1132,8 @@ svg.tech-pill-icon { color: var(--ink-70); stroke-width: 1.7; }
 .hobby-list .hobby-shot-caption { display: block; margin-top: 8px; font-size: 13px; color: var(--ink-50); transition: color 0.2s ease; }
 .hobby-shot-caption em { font-style: normal; color: var(--ink-70); }
 .hobby-shot:hover img { border-color: var(--line-strong); }
+.hobby-shot--tank { margin: 0; }
+.hobby-shot--tank img { object-position: 50% 62%; }
 .hobby-shot:hover .hobby-shot-caption { color: var(--accent); }
 
 /* ===================== Github activity ===================== */
